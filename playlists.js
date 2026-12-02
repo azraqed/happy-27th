@@ -4,7 +4,7 @@
 //  the far-left book to the far-right book (up to 10 books).
 // ---------------------------------------------------------------
 window.GIFT = {
-  title: "Happy Birthday, Alex!",
+  title: "Happy Birthday, Raza.",
   subtitle: "Everyone made you a playlist. Pick a book.",
 
   // true  = clicking a book starts its first song right away
