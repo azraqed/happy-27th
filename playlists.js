@@ -34,7 +34,8 @@ window.GIFT = {
       name: "Chitrangada",
       note: "Proof that Chitrangada is nice to Raza bhaiya",
       tracks: [
-        // no songs yet. Add them like: "songs/chitrangada/Song Name.mp3",
+        "songs/chitrangada/Why Is It Light Out - The Kilans.mp3",
+        "songs/chitrangada/Chitrangada.m4a"
       ]
     }
   ]
