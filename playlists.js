@@ -1,39 +1,41 @@
-// ---------------------------------------------------------------
-//  EDIT THIS FILE to make the gift yours.
-//  Each playlist below becomes one book on the shelf, in order from
-//  the far-left book to the far-right book (up to 10 books).
-// ---------------------------------------------------------------
+
 window.GIFT = {
-  title: "Happy Birthday, Raza.",
-  subtitle: "Everyone made you a playlist. Pick a book.",
+  title: "Happy 27th Birthday, Raza.",   // shows in the browser tab
 
   // true  = clicking a book starts its first song right away
-  // false = the book only opens the tracklist; he picks a song himself
+  // false = the book only opens the tracklist
   autoplayFirstTrack: true,
 
   playlists: [
     {
-      name: "Sam",                       // shown on the book and in the popup
-      note: "Songs for long drives.",    // optional short message
+      name: "Sejal",
+      note: "songs for raza",
       tracks: [
-        // Easiest: just the file path. Name your files like
-        //   "01 Song Title - Artist.mp3"
-        // and the title and artist are worked out for you.
-        "songs/demo/01 Little Tune - Demo Artist.wav",
-        "songs/demo/02 Slow Waltz - Demo Artist.wav",
-        // Or spell it out yourself:
-        { file: "songs/demo/03 Bright Steps - Demo Artist.wav", title: "Bright Steps", artist: "Demo Artist" }
+        "songs/sejal/Wake Me.mp3",
+        "songs/sejal/Sweet Disposition.mp3",
+        "songs/sejal/please.mp3",
+        "songs/sejal/Someone To Stay.mp3",
+        "songs/sejal/Sad Corny Fuck.mp3",
+        "songs/sejal/Dil Beparvah - The Dewarists, Season 5.mp3",
+        "songs/sejal/Sejal.m4a"
       ]
     },
     {
-      name: "Jordan",
-      note: "Turn this one up.",
+      name: "Payal",
+      note: "",
       tracks: [
-        "songs/demo/03 Bright Steps - Demo Artist.wav",
-        "songs/demo/01 Little Tune - Demo Artist.wav"
+        "songs/payal/WHERE IS MY HUSBAND!.mp3",
+        "songs/payal/Beautiful Things.mp3",
+        "songs/payal/Are You Alright.mp3",
+        "songs/payal/Payal.opus"
+      ]
+    },
+    {
+      name: "Chitrangada",
+      note: "Proof that Chitrangada is nice to Raza bhaiya",
+      tracks: [
+        // no songs yet. Add them like: "songs/chitrangada/Song Name.mp3",
       ]
     }
-    // Add more like this (don't forget the comma after the previous one):
-    // { name: "Riley", note: "", tracks: ["songs/riley/01 Song - Artist.mp3"] },
   ]
 };
