@@ -150,7 +150,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#e6dfd4;color:var(--in
       shL = VW / 2 + (SH.x - 683) * k;  shT = VH - (768 - SH.y) * k;
       rugL = VW / 2 + (447 - 683) * r;
       tt = { l: VW / 2 - 606 * k, t: VH - 768 * k + 66 * k, w: 600 * k, h: 120 * k, h1: Math.max(16, 32 * k) };
-      Object.assign(card.style, { top: VH - 768 * k + 23 * k + 'px', maxHeight: Math.max(150, 315 * k) + 'px' });
+      Object.assign(card.style, { top: VH - 768 * k + 23 * k + 'px', maxHeight: '14.5em' });
       const cw = Math.max(260, 478 * k);
       card.style.width = cw + 'px'; card.style.left = Math.min(VW / 2 + 177 * k, VW - cw - 8) + 'px';
       const bw = Math.min(VW - 16, Math.max(300, 574 * k));
@@ -167,7 +167,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#e6dfd4;color:var(--in
       const h1 = Math.min(40, Math.max(20, 0.075 * VW));
       tt = { l: 0, t: 0, w: VW, h: shT, h1 };
       const cw = Math.min(0.92 * VW, 560);
-      Object.assign(card.style, { left: (VW - cw) / 2 + 'px', width: cw + 'px', top: 0.02 * VH + 'px', maxHeight: 0.36 * VH + 'px' });
+      Object.assign(card.style, { left: (VW - cw) / 2 + 'px', width: cw + 'px', top: 0.02 * VH + 'px', maxHeight: '14.5em' });
       Object.assign($('#bar').style, { width: Math.min(0.92 * VW, 520) + 'px', bottom: Math.max(10, 0.02 * VH) + 'px' });
       stage.style.setProperty('--u', Math.min(20, Math.max(14, 0.04 * VW)) + 'px');
     }
