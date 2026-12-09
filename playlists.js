@@ -132,7 +132,7 @@ window.GIFT = {
       ]
     },
     {
-      name: "Shivaani",
+      name: "Shivani",
       note: "For Raza",
       tracks: [
         "songs/shivaani/Seven Seas Of Rhye - Queen.mp3",
